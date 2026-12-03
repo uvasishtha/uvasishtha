@@ -1,7 +1,7 @@
 
 # Hi, I'm Urvi!
 
-Data Science @ UC San Diego.
+Data Science, Minor in Cognitive Science Machine Learning @ UC San Diego.
 
 **Previously @ nOps · Grace Hopper Scholar 2026 · 2× Hackathon Winner**
 
