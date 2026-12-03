@@ -33,7 +33,7 @@ Data Science, Minor in Cognitive Science (Machine Learning) @ UC San Diego.
 - **EDGE @ UCSD:** Connected 300+ high school students with 80+ undergraduate mentors and led a web development and AI prompting workshop for 100+ attendees.
 - **Hack for Humanity & HealthLink:** Two-time hackathon winner.
 - **Grace Hopper Celebration:** 2026 Scholar.
-- **Certifications:** AWS Certified Cloud Practitioner, Intuit Design for Delight.
+- **Certifications:** **AWS Certified Cloud Practitioner**, Intuit Design for Delight.
 
 ---
 
