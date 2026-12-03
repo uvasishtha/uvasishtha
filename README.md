@@ -33,9 +33,6 @@ Data Science @ UC San Diego | Software Engineering, Cloud Infrastructure & AI
 - **Grace Hopper Celebration:** 2026 Scholar.
 - **Certifications:** AWS Certified Cloud Practitioner, Intuit Design for Delight.
 
-## Contact
 
-LinkedIn: Urvi Vasishtha  
-Email: uvasishtha@ucsd.edu
 
 **Open to Summer 2027 internship opportunities.**
