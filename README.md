@@ -1,22 +1,74 @@
-# Urvi Vasishtha
+# Hi, I’m Urvi Vasishtha
 
-**UC San Diego student | Full-stack development · AI products · data-driven applications**
+I’m a Data Science student at the University of California, San Diego, interested in building technology across software engineering, cloud infrastructure, and artificial intelligence. I enjoy turning complex problems into useful, data-driven products.
 
-I build practical software that turns complex, everyday problems into clear user experiences. My work spans full-stack web apps, AI-powered workflows, and tools that help people make better use of their data.
+**Previous Software Engineering Intern at nOps · Grace Hopper Scholar 2026**
 
-## Selected projects
+## About
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Advoc8](https://github.com/uvasishtha/advoc8) · [Live demo](https://advoc8-five.vercel.app) | Health tracking app that finds patterns in user-logged symptoms and turns them into a doctor-ready evidence brief. **HealthLink Hackathon winner.** | JavaScript · Next.js · Supabase |
-| [Triton Budget](https://github.com/uvasishtha/tritonbudget) · [Live app](https://tritonbudget.vercel.app) | Budgeting app for UCSD students with manual expense tracking, receipt scanning, and AI-assisted email receipt parsing. | TypeScript · Next.js · PostgreSQL · Gemini · Gmail API |
-| [OpenClaw AI Assistant](https://github.com/uvasishtha/openclaw-ai-assistant) | Telegram AI assistant with a persistent backend, built to run locally or on a VPS. | Python · OpenClaw · Telegram |
-| [Spotify Playlist Generator](https://github.com/uvasishtha/spotify-playlist-generator) | Creates Spotify playlists from song lists and radio programming. | Python · Spotify API · web scraping |
+- Studying Data Science at UC San Diego
+- Two-time hackathon winner
+- Interested in machine learning, cloud computing, and distributed systems
+- AWS Certified Cloud Practitioner
+- Advocate for empowering women in STEM
+- Currently exploring observability, infrastructure automation, and applied AI
+- Open to Summer 2027 internship opportunities
 
-## Technical skills
+## Technical Skills
 
-**Languages:** Python, TypeScript, JavaScript · **Web:** Next.js, React · **Data & integrations:** PostgreSQL, Supabase, Gemini, Gmail API, Spotify API
+- **Languages:** Python, JavaScript, TypeScript, SQL
+- **Cloud & Infrastructure:** AWS, Google Cloud, Terraform, GitHub Actions
+- **Frameworks & Development:** React, Next.js, PostgreSQL, Git
+- **Data Science & Machine Learning:** NumPy, Pandas, scikit-learn, TensorFlow
+
+## Featured Projects
+
+### Heatrace | Deployment Intelligence & Observability
+
+A platform in development that connects GitHub deployment activity with Datadog production telemetry to surface potential regressions and support incident investigation.
+
+**Tech:** Next.js, TypeScript, Python, PostgreSQL, REST APIs
+
+[Live demo](https://heatrace.vercel.app/)
+
+### WattWise | AI-Powered Energy Analytics
+
+An energy analytics platform that turns utility bills into personalized cost-saving recommendations. Built as a hackathon-winning project with automated bill processing and a full-stack experience.
+
+**Tech:** React, Next.js, TypeScript, AI
+
+[Live demo](https://wattwise-sandiego.vercel.app/)
+
+### Advoc8 | Healthcare Access
+
+A health tracking tool that helps users identify patterns in their symptoms and prepare a clear evidence brief for medical appointments. Winner of the HealthLink Hackathon.
+
+**Tech:** JavaScript, Next.js, Supabase
+
+[Live demo](https://advoc8-five.vercel.app/) · [Repository](https://github.com/uvasishtha/advoc8)
+
+### Influenza Immunology Research
+
+Exploratory analysis of high-dimensional immunological datasets, studying relationships between T-cell responses and influenza outcomes.
+
+**Tech:** Python, Pandas, NumPy, statistical analysis
+
+## Industry Experience
+
+### nOps | Software Engineering Intern
+
+- Contributed 20+ production pull requests across backend services, cloud infrastructure, and platform integrations.
+- Developed reusable Terraform infrastructure and automated CI/CD workflows.
+- Worked on Google Cloud Marketplace integrations, authentication, and subscription provisioning.
+
+## Beyond the Code
+
+I care about making technology more accessible and creating opportunities for women in STEM. Through EDGE at UC San Diego, I’ve helped connect 300+ high school students with 80+ undergraduate mentors.
 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/urvi-vasishtha/) · [uvasishtha@ucsd.edu](mailto:uvasishtha@ucsd.edu) · [GitHub](https://github.com/uvasishtha)
+
+---
+
+Always learning, building, and looking for the next meaningful problem to solve.
