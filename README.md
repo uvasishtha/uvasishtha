@@ -1,9 +1,11 @@
 
-# Hi, I'm Urvi Vasishtha!
+# Hi, I'm Urvi!
 
-Data Science @ UC San Diego | Software Engineering, Cloud Infrastructure & AI
+Data Science @ UC San Diego.
 
 **Previously @ nOps · Grace Hopper Scholar 2026 · 2× Hackathon Winner**
+
+[LinkedIn](https://www.linkedin.com/in/urvi-vasishtha/) · [uvasishtha@ucsd.edu](mailto:uvasishtha@ucsd.edu)
 
 ## Projects
 
@@ -33,6 +35,6 @@ Data Science @ UC San Diego | Software Engineering, Cloud Infrastructure & AI
 - **Grace Hopper Celebration:** 2026 Scholar.
 - **Certifications:** AWS Certified Cloud Practitioner, Intuit Design for Delight.
 
-
+---
 
 **Open to Summer 2027 internship opportunities.**
