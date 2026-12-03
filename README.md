@@ -1,57 +1,44 @@
 
 # Hi, I'm Urvi Vasishtha!
 
-I'm a Data Science student at UC San Diego interested in software engineering, cloud infrastructure, machine learning, and building technology that solves real-world problems.
+I'm a Data Science student at UC San Diego interested in software engineering, cloud infrastructure, and applied AI. I enjoy building scalable, data-driven products that solve real-world problems.
 
-**Previously @ nOps | Grace Hopper Scholar 2026 | 2× Hackathon Winner | AWS Certified Cloud Practitioner**
+**Previously @ nOps · Grace Hopper Scholar 2026 · 2× Hackathon Winner · AWS Certified Cloud Practitioner**
 
 [LinkedIn](https://www.linkedin.com/in/urvi-vasishtha/) · [Email](mailto:uvasishtha@ucsd.edu)
 
-## Software Engineering & Personal Projects
+## Experience
 
-| Project | Description | Technologies | Links |
-|---|---|---|---|
-| **Heatrace** | Deployment observability platform connecting GitHub activity with Datadog telemetry to detect production regressions. In development. | Next.js, TypeScript, Python, PostgreSQL | [Demo](https://heatrace.vercel.app/) |
-| **WattWise SD** | AI-powered utility bill analysis, energy optimization, and personalized cost-saving recommendations. 1st Place, Hack for Humanity — GitHub Copilot Track. | Next.js, TypeScript, Gemini API, Vitest | [Demo](https://wattwise-sandiego.vercel.app/) · [Code](https://github.com/sharonkodali/wattwise-sd) |
-| **Advoc8** | Healthcare analytics platform for symptom tracking, identifying health patterns, and generating medical appointment evidence briefs. 1st Place, HealthLink Hackathon. | Next.js, React, Supabase, Gemini API | [Demo](https://advoc8-five.vercel.app/) · [Code](https://github.com/uvasishtha/advoc8) |
-| **TritonBudget** | Personal finance platform with automated email monitoring, expense management, and secure authentication. | Next.js, TypeScript, PostgreSQL, Auth.js, Neon | — |
-| **Gamified Learning App** | Educational application exploring interactive and gamified learning experiences. | Next.js, React | — |
+**Software Engineering Intern @ nOps**
+- Shipped 20+ production PRs across backend services, cloud infrastructure, and platform integrations.
+- Developed reusable AWS Terraform modules and automated CI/CD pipelines for a platform supporting approximately $5B in cloud spend.
+- Built Google Cloud Marketplace integrations, authentication, subscription provisioning, and commitment management workflows.
 
-## Data Science & Research
+**Research — Einav Lab**
+- Analyzed high-dimensional immunological data from 176 participants across 1,656 T-cell variables to investigate influenza outcomes.
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Influenza Immunology Research — Einav Lab** | Analyzed 176 participants and 1,656 T-cell variables to investigate relationships between immune responses and influenza vaccination outcomes. | Python, Pandas, NumPy, SciPy, scikit-learn |
-| **Facial Recognition & Emotion Detection** | Developed a CNN that improved classification accuracy from 30% to 82%. Published in Curieux Academic Journal and presented to 80+ attendees. | Python, TensorFlow, CNNs |
-| **Machine Learning From Scratch** | Implemented ridge and logistic regression, gradient descent, regularization, and hyperparameter optimization. | Python, NumPy, Matplotlib |
-
-## Industry Experience
-
-### nOps — Software Engineering Intern
-
-| Project | Contributions |
-|---|---|
-| **Cloud Infrastructure** | Developed reusable AWS Terraform modules and automated GitHub Actions CI/CD workflows. |
-| **Google Cloud Marketplace** | Built backend integrations, WorkOS authentication, JWT authorization, and automated subscription provisioning. |
-| **GCP Commitment Manager** | Developed platform integrations and data workflows for cloud commitment management. |
-| **OTIS** | Contributed to an AI-powered DevOps reliability and troubleshooting agent integrating multiple engineering platforms. |
-
-**Impact:** 20+ production pull requests across backend services, infrastructure, and platform integrations supporting a platform managing approximately $5B in cloud spend.
-
-## Web Development & Consulting
+## Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| **MudLily Clay Studio** | Client-facing website developed through consulting, translating business requirements into a digital experience. | Figma, Framer |
+| **Heatrace** | Deployment intelligence and observability platform connecting GitHub activity with Datadog telemetry. In development. | Next.js, TypeScript, Python, PostgreSQL |
+| **[WattWise SD](https://github.com/sharonkodali/wattwise-sd)** | Hackathon-winning AI energy analytics platform with personalized cost-saving recommendations and 128 passing automated tests. | Next.js, TypeScript, Gemini API, Vitest |
+| **[Advoc8](https://github.com/uvasishtha/advoc8)** | Hackathon-winning healthcare platform for symptom tracking and medical appointment preparation. | Next.js, React, Supabase, Gemini API |
+| **TritonBudget** | Personal finance platform with automated email monitoring, expense management, and secure authentication. | Next.js, TypeScript, PostgreSQL, Auth.js |
+| **Gamified Learning App** | Interactive educational application incorporating gamified learning experiences. | Next.js, React |
+| **Facial Recognition & Emotion Detection** | CNN-based classification model that improved accuracy from 30% to 82%, with published research. | Python, TensorFlow, CNNs |
+| **Influenza Immunology Research** | Statistical analysis of high-dimensional immune response data and influenza outcomes. | Python, Pandas, NumPy, SciPy |
+| **Machine Learning From Scratch** | Implementation of ridge regression, logistic regression, gradient descent, and hyperparameter optimization. | Python, NumPy, Matplotlib |
+| **MudLily Clay Studio** | Client-facing website translating business requirements into a digital experience. | Figma, Framer |
 | **Valley Oak Montessori** | Responsive website, digitized administrative records, and automated attendance workflows. | React, JavaScript, Data Processing |
-| **Sci+Art Lab** | Educational website communicating nanotechnology concepts through accessible digital content. | Web Development |
+| **Sci+Art Lab** | Educational website making nanotechnology concepts more accessible. | Web Development |
 
 ## Technical Skills
 
 | Category | Technologies |
 |---|---|
 | **Programming** | Python, Java, JavaScript, TypeScript, SQL, HTML, CSS |
-| **Cloud & DevOps** | AWS, Google Cloud, Terraform, GitHub Actions, CI/CD, Databricks |
+| **Cloud & Infrastructure** | AWS, Google Cloud, Terraform, GitHub Actions, CI/CD, Databricks |
 | **Full-Stack Development** | React, Next.js, Node.js, PostgreSQL, Supabase, REST APIs, Tailwind CSS |
 | **Data Science & AI** | Pandas, NumPy, SciPy, scikit-learn, TensorFlow, Gemini API, Streamlit |
 | **Visualization & Design** | Matplotlib, Seaborn, Recharts, Figma, Framer |
@@ -59,18 +46,15 @@ I'm a Data Science student at UC San Diego interested in software engineering, c
 
 ## Leadership & Recognition
 
-| Organization / Award | Highlights |
-|---|---|
-| **EDGE @ UC San Diego** | Connected 300+ high school students with 80+ undergraduate mentors; led a web development and AI prompting workshop for 100+ attendees. |
-| **Grace Hopper Celebration** | 2026 Scholar |
-| **Hack for Humanity** | 1st Place — GitHub Copilot Track |
-| **HealthLink Hackathon** | 1st Place |
-| **Girls Who Code** | President for two years |
-| **AWS** | Certified Cloud Practitioner |
-| **Intuit** | Design for Delight Certification |
+- **EDGE @ UC San Diego:** Connected 300+ high school students with 80+ undergraduate mentors and led a web development and AI workshop for 100+ attendees.
+- **Grace Hopper Celebration:** 2026 Scholar.
+- **Hack for Humanity:** Hackathon Winner.
+- **HealthLink Hackathon:** Hackathon Winner.
+- **Girls Who Code:** President for two years.
+- **Certifications:** AWS Certified Cloud Practitioner, Intuit Design for Delight.
 
 ---
 
-**Currently exploring:** Cloud architecture, distributed systems, production observability, and applied machine learning.
+**Currently exploring:** Distributed systems, cloud architecture, observability, and applied machine learning.
 
-**Open to Summer 2027 internship opportunities in software engineering, data science, cloud infrastructure, and technology consulting.**
+**Open to Summer 2027 internship opportunities.**
