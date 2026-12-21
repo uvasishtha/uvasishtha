@@ -1,6 +1,6 @@
 # Hi, I'm Urvi Vasishtha!
 
-Data Science student at **UC San Diego** (minor in Cognitive Science, specializing in Machine Learning), graduating 2028. I build data pipelines, analytics applications, and software products that turn complex data into useful insights. My interests span data engineering, statistical analysis, cloud infrastructure, and human-centered technology, especially how people use data to understand problems and make better decisions.
+Data Science student at **UC San Diego** (minor in Cognitive Science, specializing in Machine Learning), graduating 2028. I build data pipelines, analytics applications, and software products that turn complex data into useful insights. My interests span data analytics, business intelligence, data engineering, statistical analysis, and human-centered technology.
 
 **Previously @ nOps · Grace Hopper Celebration Scholar 2026 · 2× Hackathon Winner**
 
@@ -12,8 +12,9 @@ Data Science student at **UC San Diego** (minor in Cognitive Science, specializi
 
 | **Project** | **What it is** | **Tech Stack** |
 |---|---|---|
+| [**CSV Clinic**](https://github.com/uvasishtha/csvcleaner) | Interactive data quality and cleaning tool. Upload a CSV to identify missing values, duplicates, outliers, and inconsistent data types. Preview cleaning operations and export cleaned datasets and quality reports. | Python, pandas, NumPy, Streamlit, Plotly, pytest |
 | [**GridStream**](https://github.com/uvasishtha/gridstream) | Local-first CAISO electricity analytics pipeline. Ingests and organizes 25,920 demand forecast observations, with DuckDB storage, 45 dbt models, 25 data quality tests, and an interactive forecasting dashboard. Evaluates Random Forest forecasts against a seasonal baseline. | Python, SQL, DuckDB, dbt, Airflow, scikit-learn, Streamlit, Plotly |
-| [**Heatrace**](https://github.com/uvasishtha/heatrace)  | Full-stack AI usage analytics platform that transforms uploaded CSV records into structured PostgreSQL data and interactive usage reports. Features authenticated multi-tenant workspaces, data validation, import history, and filtering by team, provider, model, and date. | Next.js, TypeScript, PostgreSQL, Drizzle, Auth.js |
+| [**Heatrace**](https://github.com/uvasishtha/heatrace) | Full-stack AI usage analytics platform that transforms uploaded CSV records into structured PostgreSQL data and interactive usage reports. Features authenticated multi-tenant workspaces, data validation, import history, and filtering by team, provider, model, and date. | Next.js, TypeScript, PostgreSQL, Drizzle, Auth.js |
 | [**WattWise SD**](https://github.com/uvasishtha/wattwise-sd) 🏆 | Hackathon-winning energy analytics application that extracts structured utility bill data, analyzes time-of-use consumption, and calculates potential savings through load redistribution. Integrates Gemini-powered recommendations and includes 128 passing tests across 8 test files. | Next.js, TypeScript, Gemini API, Vitest |
 | [**Food Delivery Analytics**](https://github.com/uvasishtha/food-delivery-analytics) | Statistical analysis of two public food delivery datasets investigating the relationship between order size and delivery time. Uses adjusted regression and robust standard errors while documenting observational findings and dataset limitations. | Python, pandas, NumPy, SciPy, Matplotlib, Seaborn, Jupyter |
 | [**Advoc8**](https://github.com/uvasishtha/advoc8) 🏆 | Healthcare data platform that organizes longitudinal symptom records into patterns, health summaries, and evidence briefs to help people prepare for medical appointments. | Next.js, JavaScript, Supabase |
@@ -23,22 +24,22 @@ Data Science student at **UC San Diego** (minor in Cognitive Science, specializi
 
 - **nOps | DevOps & Engineering Intern:** Contributed 20+ production PRs across cloud infrastructure, reusable AWS Terraform modules, CI/CD automation, GCP integrations, and customer-facing engineering for a platform providing visibility into approximately $5B in cloud spend.
 - **Cornerstone Community Consultants | Data & Product Research:** Analyzed 300+ customer survey responses for MudLily Clay Studio, presented findings and recommendations directly to the client, and supported improvements that remained in use for 8+ months.
-- **EDGE @ UC San Diego | Director:** Connected 300+ high school students with 80+ undergraduate mentors and led web development and AI prompting workshops for 100+ attendees.
+- **EDGE @ UC San Diego | Director & Outreach Chair:** Connected 300+ high school students with 80+ undergraduate mentors and led web development and AI prompting workshops for 100+ attendees.
 - **Grace Hopper Celebration:** Selected as a 2026 Scholar.
 - **Hackathons:** Two-time hackathon winner, including Hack for Humanity and HealthLink.
-- **Certifications:** AWS Certified Cloud Practitioner · Intuit Design for Delight
+- **Certifications:** AWS Certified Cloud Practitioner · Intuit Design for Delight.
 
 ## Technical Skills
 
 | **Category** | **Technologies** |
 |---|---|
 | **Languages** | Python, SQL, Java, JavaScript, TypeScript, HTML, CSS |
-| **Data & Analytics** | pandas, NumPy, SciPy, statistical modeling, data visualization, exploratory data analysis |
+| **Data & Analytics** | pandas, NumPy, SciPy, statistical modeling, data visualization, exploratory data analysis, data cleaning |
 | **Data Engineering** | PostgreSQL, DuckDB, dbt, Airflow, ETL pipelines, data quality testing |
 | **Machine Learning & AI** | scikit-learn, TensorFlow, Gemini API, model evaluation |
 | **Cloud & Infrastructure** | AWS, GCP, Terraform, GitHub Actions, CI/CD, Databricks |
 | **Backend & Full-Stack** | React, Next.js, REST APIs, Supabase, authentication, Tailwind CSS |
-| **Tools & Design** | Git, Jupyter, Vitest, Figma, Framer |
+| **Tools & Design** | Git, Jupyter, Streamlit, Plotly, pytest, Vitest, Figma, Framer |
 
 ---
 
