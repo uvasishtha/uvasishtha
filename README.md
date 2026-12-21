@@ -22,7 +22,7 @@ Data Science student at **UC San Diego** (minor in Cognitive Science, specializi
 
 ## Experience & Recognition
 
-- **nOps | DevOps & Engineering Intern:** Contributed 20+ production PRs across cloud infrastructure, reusable AWS Terraform modules, CI/CD automation, GCP integrations, and customer-facing engineering for a platform providing visibility into approximately $5B in cloud spend.
+- **nOps | Engineering Intern:** Contributed 20+ production PRs across cloud infrastructure, reusable AWS Terraform modules, CI/CD automation, GCP integrations, and customer-facing engineering for a platform providing visibility into approximately $5B in cloud spend.
 - **Cornerstone Community Consultants | Data & Product Research:** Analyzed 300+ customer survey responses for MudLily Clay Studio, presented findings and recommendations directly to the client, and supported improvements that remained in use for 8+ months.
 - **EDGE @ UC San Diego | Director & Outreach Chair:** Connected 300+ high school students with 80+ undergraduate mentors and led web development and AI prompting workshops for 100+ attendees.
 - **Grace Hopper Celebration:** Selected as a 2026 Scholar.
