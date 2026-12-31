@@ -6,7 +6,7 @@ Data Science student at **UC San Diego** (minor in Cognitive Science, specializi
 
 **Looking for:** Summer 2027 internships in data analytics, business intelligence, data engineering, data science, and software engineering.
 
-[LinkedIn](https://www.linkedin.com/in/urvi-vasishtha/) · [Email](mailto:uvasishtha@ucsd.edu)
+[LinkedIn](https://www.linkedin.com/in/urvi-vasishtha/) · [**Portfolio**](https://urvi-vasishtha.vercel.app/) · [Email](mailto:uvasishtha@ucsd.edu)
 
 ## Featured Projects
 
