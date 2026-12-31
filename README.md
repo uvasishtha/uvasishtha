@@ -1,6 +1,6 @@
 # Hi, I'm Urvi Vasishtha!
 
-Data Science student at **UC San Diego** (minor in Cognitive Science, specializing in Machine Learning), graduating 2028. I build data pipelines, analytics applications, and software products that turn complex data into useful insights. My interests span data analytics, business intelligence, data engineering, statistical analysis, and human-centered technology.
+Data Science student at **UC San Diego** (minor in Cognitive Science, specializing in Machine Learning). I build data pipelines, analytics applications, and software products that turn complex data into useful insights. My interests span data analytics, business intelligence, data engineering, statistical analysis, and human-centered technology.
 
 **Previously @ nOps · Grace Hopper Celebration Scholar 2026 · 2× Hackathon Winner**
 
